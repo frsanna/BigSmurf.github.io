@@ -173,9 +173,10 @@
   }
 
   /**
-   * @param {{place?: string, timeZone?: string, target?: string}} config
+   * @param {{title?: string, place?: string, timeZone?: string, target?: string}} config
    */
   function create(config) {
+    const title = typeof config.title === "string" ? config.title.trim() : "";
     const place = typeof config.place === "string" ? config.place.trim() : "";
     const timeZone = config.timeZone;
     const parts = parseTarget(config.target);
@@ -203,6 +204,7 @@
     }
 
     return {
+      title,
       place,
       timeZone: fault ? "" : timeZone,
       instantLabel,

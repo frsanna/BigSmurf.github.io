@@ -6,7 +6,8 @@
  * Preview another moment with ?at=YYYY-MM-DDTHH:mm:ss in the same zone.
  */
 const COUNTDOWN_CONFIG = {
-  place: "Milano",
-  timeZone: "Europe/Rome",
-  target: "2026-11-13T00:00:00",
+  title: "Children of Bodom",
+  place: "Atene",
+  timeZone: "Europe/Athens",
+  target: "2027-07-24T00:00:00",
 };
