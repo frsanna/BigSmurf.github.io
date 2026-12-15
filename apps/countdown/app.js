@@ -4,6 +4,7 @@
     typeof COUNTDOWN_CONFIG === "object" && COUNTDOWN_CONFIG ? COUNTDOWN_CONFIG : {},
   );
 
+  const titleNode = document.getElementById("title");
   const placeNode = document.getElementById("place");
   const instantNode = document.getElementById("instant");
   const readout = document.getElementById("readout");
@@ -19,9 +20,10 @@
     seconds: document.querySelector('[data-unit="seconds"]'),
   };
 
+  titleNode.textContent = model.title;
   placeNode.textContent = model.place;
   instantNode.textContent = model.instantLabel;
-  document.title = model.place || "Countdown";
+  document.title = model.title || "Countdown";
 
   const offset = readPreviewOffset(model);
   let wearTimer = 0;
@@ -54,7 +56,7 @@
     if (phase === "fault") {
       writeStatus("Istante illeggibile.", "fault");
     } else if (phase === "open" || phase === "sealed") {
-      writeStatus(`${model.place}. ${model.instantLabel}.`, phase);
+      writeStatus(`${model.title}. ${model.place}. ${model.instantLabel}.`, phase);
     } else {
       const left = model.remaining(current);
       writeStatus(
@@ -169,6 +171,7 @@
     const at = new URLSearchParams(window.location.search).get("at");
     if (!at || clock.fault) return 0;
     const preview = CountdownLogic.create({
+      title: clock.title,
       place: clock.place,
       timeZone: clock.timeZone,
       target: at,
