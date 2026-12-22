@@ -100,6 +100,7 @@ function build() {
   copy('resources/curriculum.pdf');
   copy('apps');
   copy('src/pages/gloamspire', 'gloamspire'); // support and privacy policy linked from the App Store and the game
+  copy('src/pages/app-ads.txt', 'app-ads.txt'); // AdMob seller record, must sit at the domain root
   copy('CNAME');
   write(path.join(DIST, '.nojekyll'), '');
   write(
