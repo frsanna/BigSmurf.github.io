@@ -20,7 +20,7 @@
     "websiteLabel": "francescosanna.eu"
   },
   "hero": {
-    "lead": "15+ years in software, more than ten of them leading as well as building. The work is direction with clients, the architecture, and the delivery.",
+    "lead": "15+ years in software, more than ten of them leading as well as building. With clients, I set the direction, the architecture, and the delivery.",
     "facts": [
       {
         "value": "15+",
@@ -38,11 +38,11 @@
   },
   "about": {
     "paragraphs": [
-      "A developer from the start, and still in the code: the architecture, the people building it, and what it takes to reach production.",
+      "A developer from the start, and still in the code. That covers the architecture, the people building it, and getting it to production.",
       "The technical voice with the client, from the first estimate to the steering meeting, including system integrators and delivery partners.",
-      "Client engagements and internal work, hiring interviews, and evaluation of people’s performance and results. Also able to conceive a product and drive its development from scratch."
+      "Client engagements and internal work, hiring interviews, and evaluation of people’s performance and results. I have also conceived a product and carried its development from scratch."
     ],
-    "pdfSummary": "More than fifteen years in software, starting as a developer. For more than ten years, leading as well as building, and for over five of those years technical direction was the core of the job. Dozens of clients, from fashion and retail to banking and insurance, and work with system integrators and delivery partners. With the client, from the need and the solution through to production. Accountable after go-live. Hiring interviews, and evaluation of people’s performance and results."
+    "pdfSummary": "More than fifteen years in software, starting as a developer. For more than ten years the work has been leading as well as building. For over five of those years, technical direction was the main part of the job. Dozens of clients, from fashion and retail to banking and insurance, and work with system integrators and delivery partners. Client work runs from the need and the solution through to production, and it includes accountability after go-live. Hiring interviews, and evaluation of people’s performance and results."
   },
   "practice": [
     {
@@ -59,7 +59,7 @@
     },
     {
       "title": "Solution study",
-      "text": "With the client and the technical counterparts, from the real need to the architecture: pros, cons, cost, the technologies to adopt, and best practices. Support from the first conversation through to delivery."
+      "text": "With the client and the technical counterparts, the work runs from the real need to the architecture: pros, cons, cost, the technologies to adopt, and best practices. Support runs from the first conversation through to delivery."
     }
   ],
   "experience": [
@@ -88,8 +88,8 @@
           "short": "Develop production features with React, TypeScript, and REST integrations."
         },
         {
-          "text": "Hold the quality bar in code review and pairing, and leave shared integration libraries so the next project does not start from zero.",
-          "short": "Hold the quality bar in code review and pairing, and leave shared integration libraries so the next project does not start from zero."
+          "text": "In code review and pairing, keep the standard high, and leave shared integration libraries so the next project does not start from zero.",
+          "short": "In code review and pairing, keep the standard high, and leave shared integration libraries so the next project does not start from zero."
         }
       ],
       "org": "Stackhouse",
@@ -147,13 +147,6 @@
   "projects": {
     "items": [
       {
-        "name": "Shared Integration Libraries",
-        "stack": "TypeScript, React, REST APIs",
-        "text": "Shared libraries for the web work we deliver. The code stays clean and documented, so the next project repeats less of the last one.",
-        "pdfName": "",
-        "pdf": ""
-      },
-      {
         "name": "Enterprise Integrations & Widgets",
         "stack": "JavaScript, Angular, Node.js, CSS, REST APIs",
         "text": "Custom integrations for enterprise clients across industries, from the first scope through delivery. Also embeddable chat and video-chat widgets: real-time messaging, notifications, and event handling, used in client portals. The widget work covered new builds and later changes to fix or modernize them.",
@@ -164,6 +157,13 @@
         "name": "Technical Training",
         "stack": "JavaScript SDKs, REST APIs",
         "text": "Workshops designed and run for international client teams, from a first overview to hands-on practice. They covered JavaScript SDKs, REST APIs, and solution architecture, so those teams could own what had been shipped.",
+        "pdfName": "",
+        "pdf": ""
+      },
+      {
+        "name": "Shared Integration Libraries",
+        "stack": "TypeScript, React, REST APIs",
+        "text": "Shared libraries for the web work we deliver. The code stays clean and documented, so the next project repeats less of the last one.",
         "pdfName": "",
         "pdf": ""
       }
@@ -222,7 +222,7 @@
     ]
   },
   "contact": {
-    "intro": "Write to me, or find me on LinkedIn. I read every message, and I reply.",
+    "intro": "Write about a role, or about a piece of work. I read every message, and I reply.",
     "footnote": "Open to remote work, relocation, or regular travel."
   },
   "gdpr": "I authorize the processing of personal data contained in my curriculum vitae pursuant to Art. 13 of the GDPR (EU Regulation 2016/679)."

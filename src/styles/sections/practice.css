@@ -9,11 +9,11 @@
   border-top: 1px solid var(--line);
 }
 .practice-row:last-child { border-bottom: 1px solid var(--line); }
-.practice-row h3 { font-size: clamp(1.2rem, 2vw, 1.45rem); letter-spacing: -0.02em; }
+.practice-row h3 { font-size: clamp(1.2rem, 2vw, 1.45rem); letter-spacing: 0; }
 .practice-row p { color: var(--text2); font-size: 1.05rem; }
 .practice-row p span { display: inline-block; white-space: nowrap; }
 .practice-text { max-width: 62ch; }
-.practice-row p span + span::before { content: "·"; color: var(--accent); padding-inline: 0.55rem; }
+.practice-row p span:not(:last-child)::after { content: "·"; color: var(--text2); padding-inline: 0.55rem; }
 @media (max-width: 680px) {
-  .practice-row { grid-template-columns: 1fr; gap: 0.3rem; }
+  .practice-row { grid-template-columns: 1fr; gap: var(--space-sm); }
 }

@@ -4,5 +4,5 @@
   padding: 0.9rem 0; border-bottom: 1px solid var(--line); font-weight: 500;
 }
 .edu-list li span, .edu-list li a { min-width: 0; }
-.edu-list .icon { color: var(--accent); width: 1.4em; height: 1.4em; margin-top: 0.2rem; }
+.edu-list .icon { color: var(--text2); width: 1.4em; height: 1.4em; margin-top: 0.2rem; }
 .edu-label { margin: 2rem 0 0.35rem; font-size: 1.05rem; font-weight: 650; color: var(--text); }

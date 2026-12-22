@@ -99,6 +99,7 @@ function build() {
   copy('resources/img/logo.ico', 'favicon.ico');
   copy('resources/curriculum.pdf');
   copy('apps');
+  copy('src/pages/gloamspire', 'gloamspire'); // support and privacy policy linked from the App Store and the game
   copy('CNAME');
   write(path.join(DIST, '.nojekyll'), '');
   write(

@@ -29,7 +29,7 @@ module.exports = {
       })
       .join('');
     return `
-<section id="experience" class="section section-alt" aria-labelledby="experience-title">
+<section id="experience" class="section" aria-labelledby="experience-title">
   <div class="wrap">
     <header class="section-head"><h2 id="experience-title">Experience</h2></header>
     <ol class="timeline">${items}</ol>

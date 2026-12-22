@@ -22,6 +22,7 @@ src/
 scripts/                 ← build.js, build-pdf.sh, build-og.sh, serve.js
 resources/               ← curriculum.pdf (+ .sha256 sync stamp), favicons, certificates
 apps/                    ← standalone mini apps, copied as-is (hidden, disallowed in robots.txt)
+src/pages/gloamspire/    ← support and privacy policy for the Gloamspire app, copied as-is to /gloamspire/
 ```
 
 ## Commands

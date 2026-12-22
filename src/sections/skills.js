@@ -14,7 +14,7 @@ module.exports = {
       )
       .join('');
     return `
-<section id="skills" class="section section-alt" aria-labelledby="skills-title">
+<section id="skills" class="section" aria-labelledby="skills-title">
   <div class="wrap">
     <header class="section-head"><h2 id="skills-title">Skills</h2></header>
     <div class="skill-groups">${groups}</div>

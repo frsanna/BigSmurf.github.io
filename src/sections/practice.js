@@ -2,6 +2,7 @@ const { esc } = require('../lib/html');
 
 module.exports = {
   id: 'practice',
+  nav: 'Practice',
   render({ practice }) {
     const rows = practice
       .map((row) => {
@@ -18,7 +19,7 @@ module.exports = {
     return `
 <section id="practice" class="section section-practice" aria-labelledby="practice-title">
   <div class="wrap">
-    <h2 id="practice-title" class="sr-only">Practice</h2>
+    <header class="section-head"><h2 id="practice-title">With clients</h2></header>
     <ul class="practice">${rows}</ul>
   </div>
 </section>`;

@@ -1,6 +1,6 @@
 .skill-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: var(--space-xl) var(--space-lg); }
-.skill-group h3 { font-size: 1.05rem; margin-bottom: var(--space-md); padding-bottom: var(--space-xs); border-bottom: 2px solid var(--accent-strong); }
+.skill-group h3 { font-size: 1.05rem; margin-bottom: var(--space-md); padding-bottom: var(--space-xs); border-bottom: 1px solid var(--line); }
 .chips { display: grid; gap: var(--space-xs); }
 .chips li { position: relative; padding-left: 1.15rem; font-size: 1.02rem; color: var(--text); }
-.chips li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 0.4em; height: 0.4em; border-radius: 50%; background: var(--accent); }
+.chips li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 0.28em; height: 0.28em; border-radius: 50%; background: var(--text2); }
 .skills-note { margin-top: var(--space-xl); max-width: 42ch; color: var(--text2); font-size: 1.05rem; }
